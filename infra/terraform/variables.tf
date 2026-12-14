@@ -37,3 +37,15 @@ variable "allowed_ssh_cidr_ec2" {
 #   type        = string
 #   sensitive   = true
 # }
+
+# env ファイル置き場の S3 バケット名（公開リポジトリに載せないため変数化）
+# terraform.tfvars で設定する（gitignore 済み）
+variable "api_env_bucket_name" {
+  description = "S3 bucket name for the API env file"
+  type        = string
+}
+
+variable "app_env_bucket_name" {
+  description = "S3 bucket name for the app env file"
+  type        = string
+}

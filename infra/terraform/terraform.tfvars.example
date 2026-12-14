@@ -3,6 +3,10 @@ aws_region = "ap-northeast-1"
 # SSH アクセスを許可する自宅 IP（/32 で指定）
 allowed_ssh_cidr_ec2 = "x.x.x.x/32"
 
+# env ファイル置き場の S3 バケット名（既存バケットの名前をそのまま書く）
+api_env_bucket_name = "your-api-env-bucket"
+app_env_bucket_name = "your-app-env-bucket"
+
 # RDS 暗号化に使用する KMS キー ARN
 rds_kms_key_id = "arn:aws:kms:ap-northeast-1:123456789012:key/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
 

@@ -2,7 +2,7 @@
 # S3: API env ファイル
 # -------------------------------------------------------------------
 resource "aws_s3_bucket" "api_env" {
-  bucket = "***REMOVED***"
+  bucket = var.api_env_bucket_name
 }
 
 resource "aws_s3_bucket_public_access_block" "api_env" {
@@ -18,7 +18,7 @@ resource "aws_s3_bucket_public_access_block" "api_env" {
 # S3: App env ファイル
 # -------------------------------------------------------------------
 resource "aws_s3_bucket" "app_env" {
-  bucket = "***REMOVED***"
+  bucket = var.app_env_bucket_name
 }
 
 resource "aws_s3_bucket_public_access_block" "app_env" {
